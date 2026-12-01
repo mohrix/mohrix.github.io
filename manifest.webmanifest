@@ -1,15 +1,1 @@
-{
-  "name": "MOHRIX Digital Identity",
-  "short_name": "MOHRIX",
-  "start_url": ".",
-  "display": "standalone",
-  "background_color": "#09090c",
-  "theme_color": "#09090c",
-  "icons": [
-    {
-      "src": "assets/icons/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    }
-  ]
-}
+{"name":"MOHRIX","short_name":"MOHRIX","start_url":"./","display":"standalone","background_color":"#08090B","theme_color":"#08090B","icons":[{"src":"assets/images/favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}

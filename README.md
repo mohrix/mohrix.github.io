@@ -1,55 +1,38 @@
-# MOHRIX — Personal Digital Identity
+# MOHRIX — personal brand website
 
-A responsive, bilingual (English / Arabic) personal landing page for MOHRIX. Built with static HTML, CSS, and JavaScript for GitHub Pages.
+Static site (HTML, CSS, vanilla JS). No build step, no dependencies, no tracking. English (LTR) and Arabic (RTL), choice saved in `localStorage`.
 
-## Features
-- Custom MOHRIX geometric monogram and dark crimson visual identity
-- Responsive layout designed mobile-first
-- English / Arabic language switch with RTL support
-- Instagram, Telegram, Discord, and GitHub links configured
-- Scroll progress, reveal effects, mobile navigation
-- Reduced-motion accessibility support
-- No backend, API keys, or build step required
-
-## Personal links
-Edit `assets/js/config.js` to update your social links.
-
-Current configured links:
-- Instagram: https://www.instagram.com/moh.x.dev/
-- Telegram: https://t.me/b_u_dj
-- Discord: https://discord.gg/TBzUjJRV
-- GitHub: https://github.com/mohrix
+## Edit your content
+Everything personal lives in `assets/js/config.js`:
+- `socials` — set `url` for GitHub, Telegram, Discord, YouTube, LinkedIn. Empty `""` = hidden everywhere (cards, footer, contact).
+- `email` — shown in Contact only when set.
+- `projects` — add objects (title, description, tags, repo, demo, image). Empty array shows the empty state.
+- `i18n` — all English and Arabic text.
 
 ## Deploy to GitHub Pages
+1. Create a **public** repo named `YOUR-GITHUB-USERNAME.github.io`.
+2. In this folder:
+   ```bash
+   git init -b main
+   git add .
+   git commit -m "Launch MOHRIX"
+   git remote add origin https://github.com/YOUR-GITHUB-USERNAME/YOUR-GITHUB-USERNAME.github.io.git
+   git push -u origin main
+   ```
+3. On GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+4. The workflow in `.github/workflows/deploy.yml` runs on every push to `main`. Check the **Actions** tab, then open `https://YOUR-GITHUB-USERNAME.github.io/`.
 
-### Option A — User site (recommended)
-1. Create a GitHub repository named exactly `mohrix.github.io` under the `mohrix` account.
-2. Upload all project files and folders to the repository root.
-3. Open **Settings → Pages**.
-4. Set the build and deployment source to **GitHub Actions**.
-5. Push to the `main` branch. The workflow in `.github/workflows/deploy.yml` deploys automatically.
-6. Visit `https://mohrix.github.io/` after the workflow completes.
-
-### Option B — Project repository
-If the repository has another name, GitHub Pages will normally publish under `https://mohrix.github.io/REPOSITORY/`. Check asset paths if using this option.
-
-## Local preview
-Open `index.html` in a browser. For a local server, run:
+## Replace the placeholder URL
+Replace `YOUR-GITHUB-USERNAME` in `index.html`, `robots.txt`, `sitemap.xml` and `assets/js/config.js`:
 ```bash
-python -m http.server 8000
+sed -i 's/YOUR-GITHUB-USERNAME/your-real-username/g' index.html robots.txt sitemap.xml assets/js/config.js
 ```
-Then visit `http://localhost:8000`.
+(On macOS use `sed -i ''`.) This fixes the canonical link and the social preview image URL. After deploying, test the preview with each platform's link debugger.
 
-## Free address
-- GitHub Pages provides a free `github.io` address.
-- Cloudflare Pages provides a free `pages.dev` subdomain for projects hosted there.
-- A custom domain such as `.com` is generally a paid registration. Never enter payment details into unofficial “free domain” offers.
+## Free address options
+- **Free hosting subdomain** — `username.github.io`. Free, reliable, you don't own the name. Best starting point.
+- **Free custom subdomain** — a name under someone else's domain (for example `you.some-service.dev`), pointed at GitHub Pages with a CNAME record. Free, but it depends on that service staying online. Check a service's current status and rules yourself before relying on it; I did not verify any.
+- **Paid registered domain** — `yourname.com`, about a year at a time. You own it and can move hosts. Add it under Settings → Pages → Custom domain.
 
-## Before launch
-- Confirm the repository name and GitHub Pages settings.
-- Test the live site on your own phone.
-- Check all social destinations.
-- Add a custom domain only if you own one and have configured DNS.
-
-## License
-Personal project starter. Replace or extend content as needed.
+## Files
+`index.html` · `assets/css/style.css` · `assets/js/{config,main}.js` · `assets/images/` (favicon, OG image) · `manifest.webmanifest` · `robots.txt` · `sitemap.xml` · `404.html` · `.github/workflows/deploy.yml`
