@@ -1,0 +1,15 @@
+{
+  "name": "MOHRIX Digital Identity",
+  "short_name": "MOHRIX",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#09090c",
+  "theme_color": "#09090c",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

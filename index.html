@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090c">
+  <meta name="description" content="MOHRIX — a digital space for technology, development, cybersecurity learning, and creative projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MOHRIX — Digital Identity">
+  <meta property="og:description" content="Building beyond the digital. Explore my world and connect.">
+  <meta property="og:image" content="assets/images/social-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>MOHRIX — Digital Identity</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="progress" id="progress"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="MOHRIX home">
+      <span class="brand-mark">M<span></span></span>
+      <span class="brand-name">MOHRIX<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#interests" data-i18n="navFocus">Focus</a>
+      <a href="#connect" data-i18n="navConnect">Connect</a>
+    </nav>
+    <div class="top-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">عربي</button>
+      <a class="nav-cta" href="#connect"><span data-i18n="navCta">Let's connect</span><span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span><span data-i18n="eyebrow">DIGITAL IDENTITY / 001</span></div>
+          <h1><span data-i18n="heroLine1">Building</span><br><span class="outline" data-i18n="heroLine2">Beyond The</span><br><span class="accent" data-i18n="heroLine3">Digital.</span></h1>
+          <p class="hero-description" data-i18n="heroDesc">Exploring technology, building ideas, and learning how the digital world works — one project at a time.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#connect"><span data-i18n="explore">Explore my world</span><span>↗</span></a>
+            <a class="button button-ghost" href="#about" data-i18n="moreAbout">More about me</a>
+          </div>
+          <div class="hero-meta"><span>INDEPENDENT MINDSET</span><span class="meta-line"></span><span>ALWAYS LEARNING</span></div>
+        </div>
+        <div class="hero-art reveal" aria-label="MOHRIX abstract monogram">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="art-cross cross-a"></div><div class="art-cross cross-b"></div>
+          <div class="monogram-wrap"><div class="monogram">M</div><div class="monogram-cut"></div></div>
+          <div class="art-label label-top">M / 01 <span>IDENTITY SYSTEM</span></div>
+          <div class="art-label label-bottom"><span class="tiny-square"></span> DIGITAL / CREATIVE / TECH</div>
+          <div class="art-coordinate">33°06' N<br>06°04' E</div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span data-i18n="scroll">SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>© MOHRIX</span></div>
+    </section>
+
+    <section class="about section-shell section-pad" id="about">
+      <div class="section-heading reveal"><span class="section-index">01 / ABOUT</span><span class="section-kicker" data-i18n="aboutKicker">A LITTLE INTRODUCTION</span></div>
+      <div class="about-grid">
+        <h2 class="reveal" data-i18n="aboutTitle">Curiosity is<br>the <span class="accent">starting point.</span></h2>
+        <div class="about-copy reveal">
+          <p data-i18n="aboutText">Welcome to my digital space. I'm passionate about technology, programming, cybersecurity learning, Linux, and exploring the possibilities of artificial intelligence. Always learning, building, and creating.</p>
+          <div class="about-note"><span class="note-mark">✳</span><span data-i18n="aboutNote">Not here to follow the noise. Here to build with purpose.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus section-shell section-pad" id="interests">
+      <div class="section-heading reveal"><span class="section-index">02 / FOCUS</span><span class="section-kicker" data-i18n="focusKicker">WHAT I'M INTO</span></div>
+      <div class="focus-intro reveal"><h2 data-i18n="focusTitle">Areas of <span class="accent">curiosity.</span></h2><p data-i18n="focusDesc">The fields and tools that keep me experimenting, learning, and moving forward.</p></div>
+      <div class="focus-grid">
+        <article class="focus-card reveal"><div class="card-top"><span>01</span><span class="card-icon">⌘</span></div><h3>Cybersecurity</h3><p data-i18n="cyberDesc">Understanding digital security and learning responsible security practices.</p><span class="card-arrow">↗</span></article>
+        <article class="focus-card reveal"><div class="card-top"><span>02</span><span class="card-icon">〈/〉</span></div><h3>Development</h3><p data-i18n="devDesc">Turning ideas into useful experiences through code and experimentation.</p><span class="card-arrow">↗</span></article>
+        <article class="focus-card reveal"><div class="card-top"><span>03</span><span class="card-icon">◉</span></div><h3>Linux & Systems</h3><p data-i18n="linuxDesc">Exploring open systems, command-line tools, and how things work.</p><span class="card-arrow">↗</span></article>
+        <article class="focus-card reveal"><div class="card-top"><span>04</span><span class="card-icon">✳</span></div><h3>Artificial Intelligence</h3><p data-i18n="aiDesc">Discovering new ways to create, automate, and solve problems with AI.</p><span class="card-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="connect section-shell section-pad" id="connect">
+      <div class="section-heading reveal"><span class="section-index">03 / CONNECTION</span><span class="section-kicker" data-i18n="connectKicker">FIND ME ONLINE</span></div>
+      <div class="connect-heading reveal"><div><h2 data-i18n="connectTitle">Let's make a<br><span class="accent">connection.</span></h2></div><p data-i18n="connectDesc">Have an idea, want to collaborate, or simply want to say hello? Choose your platform and reach out.</p></div>
+      <div class="social-grid" id="socialGrid"></div>
+      <div class="contact-strip reveal"><div><span class="strip-label" data-i18n="openLine">OPEN TO CONNECTIONS</span><h3 data-i18n="contactTitle">Good conversations start somewhere.</h3></div><a class="button button-primary" href="https://t.me/b_u_dj" target="_blank" rel="noopener noreferrer"><span data-i18n="messageMe">Message me</span><span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="footer section-shell">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">M<span></span></span><span class="brand-name">MOHRIX<span class="brand-dot">.</span></span></a>
+    <span class="footer-center" data-i18n="footerLine">Designed with purpose. Built with curiosity.</span>
+    <span class="footer-copy">© <span id="year"></span> MOHRIX</span>
+  </footer>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
