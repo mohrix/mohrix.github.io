@@ -2,7 +2,7 @@
 window.MOHRIX_CONFIG = {
   name: "MOHRIX",
   role: { en: "Penetration Tester · Security Researcher", ar: "مختبر اختراق · باحث أمن سيبراني" },
-  siteUrl: "https://mohrix.github.io/",
+  siteUrl: "https://mohrix.is-a.dev/",
   email: "",                       // e.g. "hello@example.com" — shown only when set
   languages: { default: "en" },    // "en" or "ar"
   socials: [
